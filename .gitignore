@@ -1,2 +1,3 @@
 tlsscan
 *.out
+/results.txt
